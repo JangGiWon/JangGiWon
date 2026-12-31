@@ -2,7 +2,7 @@
   <img src="assets/oriris-banner.gif" alt="ORIRIS — JangGiWon, floating cat-box mascot" width="100%"/>
 </p>
 
-I’m a systems software engineer working in **mobile telecommunications**, with domain expertise in **3GPP core network systems (EPC / EIR)**.
+I’m a systems software engineer working in **mobile telecommunications**, with domain expertise in **3GPP-based 4G and 5G core networks**.
 
 My focus is reliable systems software and practical developer tools.
 
