@@ -32,7 +32,7 @@ Measure speed and latency, tune Windows TCP settings, and restore defaults.
 **Platforms & Tooling**
 
 <p>
-  <img src="assets/stack/unix.svg" alt="UNIX" height="30"/>
+  <img src="assets/stack/unix-logo.svg" alt="UNIX" height="30"/>
   <img src="assets/stack/linux.svg" alt="Linux" height="30"/>
   <img src="assets/stack/docker.svg" alt="Docker" height="30"/>
   <img src="assets/stack/podman.svg" alt="Podman" height="30"/>
