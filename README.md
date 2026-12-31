@@ -2,7 +2,9 @@
   <img src="assets/oriris-banner.gif" alt="ORIRIS — JangGiWon, floating cat-box mascot" width="100%"/>
 </p>
 
-I build tools for coding agents and Windows networking, with a focus on reliable systems and practical developer workflows.
+I’m a systems software engineer working in **mobile telecommunications**, with domain expertise in **3GPP core network systems (EPC / EIR)**.
+
+My focus is reliable systems software and practical developer tools.
 
 ## Selected projects
 
@@ -14,7 +16,6 @@ See remaining context, rate-limit usage, and session cost above the Claude Code 
 
 **[Windows 11 Network Optimizer](https://github.com/JangGiWon/Windows11-Network-Optimizer)**  
 Measure speed and latency, tune Windows TCP settings, and restore defaults.
-
 
 ## Technical stack
 
@@ -31,9 +32,10 @@ Measure speed and latency, tune Windows TCP settings, and restore defaults.
 **Platforms & Tooling**
 
 <p>
+  <img src="assets/stack/unix.svg" alt="UNIX" height="30"/>
   <img src="assets/stack/linux.svg" alt="Linux" height="30"/>
-  <img src="assets/stack/hpux.svg" alt="HP-UX" height="30"/>
-  <img src="assets/stack/gcc.svg" alt="GCC" height="30"/>
-  <img src="assets/stack/git.svg" alt="Git" height="30"/>
+  <img src="assets/stack/docker.svg" alt="Docker" height="30"/>
   <img src="assets/stack/podman.svg" alt="Podman" height="30"/>
+  <img src="assets/stack/kubernetes.svg" alt="Kubernetes" height="30"/>
+  <img src="assets/stack/git.svg" alt="Git" height="30"/>
 </p>
