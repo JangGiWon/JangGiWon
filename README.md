@@ -8,10 +8,10 @@ My focus is reliable systems software and practical developer tools.
 
 ## Principles
 
-> **Understand why before deciding how.**
->
-> Keep only what earns its place.  
-> Be flexible in execution, rigorous in verification.
+**Understand why before deciding how.**
+
+Keep only what earns its place.  
+Be flexible in execution, rigorous in verification.
 
 ## Selected projects
 
