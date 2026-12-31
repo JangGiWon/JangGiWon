@@ -6,7 +6,7 @@ I’m a systems software engineer working in **mobile telecommunications**, with
 
 My focus is reliable systems software and practical developer tools.
 
-## Engineering Philosophy
+## How I work
 
 > **Understand why before deciding how.**
 >
