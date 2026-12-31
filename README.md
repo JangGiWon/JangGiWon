@@ -29,27 +29,27 @@ Measure speed and latency, tune Windows TCP settings, and restore defaults.
 **Languages & Scripting**
 
 <p>
-  <img src="assets/stack/c.svg" alt="C" height="30"/>
-  <img src="assets/stack/cpp.svg" alt="C++" height="30"/>
-  <img src="assets/stack/java.svg" alt="Java" height="30"/>
-  <img src="assets/stack/python.svg" alt="Python" height="30"/>
-  <img src="assets/stack/shell.svg" alt="Shell" height="30"/>
+  <img src="assets/stack/v2/c.svg" alt="C" height="32"/>
+  <img src="assets/stack/v2/cpp.svg" alt="C++" height="32"/>
+  <img src="assets/stack/v2/java.svg" alt="Java" height="32"/>
+  <img src="assets/stack/v2/python.svg" alt="Python" height="32"/>
+  <img src="assets/stack/v2/shell.svg" alt="Shell" height="32"/>
 </p>
 
 **Systems & Tooling**
 
 <p>
-  <img src="assets/stack/unix-logo.svg" alt="UNIX" height="30"/>
-  <img src="assets/stack/linux.svg" alt="Linux" height="30"/>
-  <img src="assets/stack/git.svg" alt="Git" height="30"/>
+  <img src="assets/stack/v2/unix-logo.svg" alt="UNIX" height="32"/>
+  <img src="assets/stack/v2/linux.svg" alt="Linux" height="32"/>
+  <img src="assets/stack/v2/git.svg" alt="Git" height="32"/>
 </p>
 
 **Containers & Infrastructure**
 
 <p>
-  <img src="assets/stack/docker.svg" alt="Docker" height="30"/>
-  <img src="assets/stack/podman.svg" alt="Podman" height="30"/>
-  <img src="assets/stack/kubernetes.svg" alt="Kubernetes" height="30"/>
-  <img src="assets/stack/okd.svg" alt="OKD" height="30"/>
-  <img src="assets/stack/openstack.svg" alt="OpenStack" height="30"/>
+  <img src="assets/stack/v2/docker.svg" alt="Docker" height="32"/>
+  <img src="assets/stack/v2/podman.svg" alt="Podman" height="32"/>
+  <img src="assets/stack/v2/kubernetes.svg" alt="Kubernetes" height="32"/>
+  <img src="assets/stack/v2/okd.svg" alt="OKD" height="32"/>
+  <img src="assets/stack/v2/openstack.svg" alt="OpenStack" height="32"/>
 </p>
