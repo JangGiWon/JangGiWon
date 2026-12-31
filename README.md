@@ -6,6 +6,13 @@ I’m a systems software engineer working in **mobile telecommunications**, with
 
 My focus is reliable systems software and practical developer tools.
 
+## Engineering Philosophy
+
+> **Understand why before deciding how.**
+>
+> Keep only what earns its place.  
+> Be flexible in execution, rigorous in verification.
+
 ## Selected projects
 
 **[agent-harness](https://github.com/JangGiWon/agent-harness)**  
