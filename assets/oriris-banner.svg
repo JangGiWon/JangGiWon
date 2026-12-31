@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+ <title id="title">ORIRIS</title><desc id="desc">ORIRIS, JangGiWon. A gently floating and blinking cat-box mascot against a midnight-blue banner.</desc>
+ <defs>
+  <linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#080b12"/><stop offset="70%" stop-color="#101c33"/><stop offset="100%" stop-color="#100e20"/></linearGradient>
+  <linearGradient id="accent"><stop offset="0%" stop-color="#3b82f6"/><stop offset="68%" stop-color="#60a5fa"/><stop offset="100%" stop-color="#a78bfa"/></linearGradient>
+  <radialGradient id="halo"><stop offset="0%" stop-color="#2463e5" stop-opacity=".27"/><stop offset="56%" stop-color="#235ebc" stop-opacity=".15"/><stop offset="100%" stop-color="#0b1021" stop-opacity="0"/></radialGradient>
+  <radialGradient id="purple"><stop offset="0%" stop-color="#8052d8" stop-opacity=".28"/><stop offset="100%" stop-color="#8052d8" stop-opacity="0"/></radialGradient>
+  <linearGradient id="front" x1="0" y1="0" x2=".5" y2="1"><stop offset="0%" stop-color="#ffffff"/><stop offset="100%" stop-color="#e8f0ff"/></linearGradient>
+  <linearGradient id="side" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#c3d7ff"/><stop offset="100%" stop-color="#a5b2e9"/></linearGradient>
+  <filter id="floatingShadow" x="-30%" y="-35%" width="170%" height="190%"><feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#00091d" flood-opacity=".45"/></filter>
+  <clipPath id="panel"><rect width="1200" height="280" rx="16"/></clipPath>
+ </defs>
+ <rect width="1200" height="280" fill="#080b12"/><g clip-path="url(#panel)">
+  <rect width="1200" height="280" fill="url(#background)"/>
+  <g opacity="0.78"><animate attributeName="opacity" values=".78;.89;.78;.67;.78" dur="6s" repeatCount="indefinite"/>
+   <ellipse cx="947" cy="139" rx="320" ry="202" fill="url(#halo)"/>
+   <ellipse cx="1062" cy="165" rx="180" ry="172" fill="url(#purple)"/>
+  </g>
+  <path d="M810 1H1199 M1199 280H1015" fill="none" stroke="#364664" opacity=".4"/>
+  <text x="59" y="151" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="69" letter-spacing="12" fill="#f4f7ff">ORIRIS</text>
+  <text x="64" y="191" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#a6bee0">@JangGiWon</text>
+  <rect x="64" y="56" width="48" height="4" rx="2" fill="url(#accent)"/>
+  <g transform="translate(943 139)">
+   <ellipse cy="106" rx="86" ry="10" fill="#020615" opacity=".38"/>
+   <g transform="translate(0 7.000)"><animateTransform attributeName="transform" type="translate" values="0 7;0 -7;0 7" keyTimes="0;.5;1" calcMode="spline" keySplines=".42 0 .58 1;.42 0 .58 1" dur="6s" repeatCount="indefinite"/>
+     <g transform="rotate(0.000)"><animateTransform attributeName="transform" type="rotate" values="0;2.2;0;-2.2;0" keyTimes="0;.25;.5;.75;1" calcMode="spline" keySplines=".42 0 .58 1;.42 0 .58 1;.42 0 .58 1;.42 0 .58 1" dur="6s" repeatCount="indefinite"/>
+       <g transform="scale(3.85) translate(-28 -27.5)" filter="url(#floatingShadow)">
+        <g stroke="#24354f" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M6 42 H36 L50 48 H20 Z" fill="#5675ad"/>
+  <path d="M36 12 L50 18 V48 L36 42 Z" fill="url(#side)"/>
+  <path d="M9 12 Q10 4 15 6 Q17 8 18 12 M24 12 Q25 8 27 6 Q32 4 33 12" fill="#f4f7ff"/>
+  <rect x="6" y="12" width="30" height="30" rx=".4" fill="url(#front)"/>
+  <path d="M11.5 10.5 Q12 7.5 14.5 8.5 L15.5 10.5 Z M26.5 10.5 L27.5 8.5 Q30 7.5 30.5 10.5 Z" fill="#c7c6f5" stroke="none"/>
+  <ellipse cx="11" cy="30" rx="2.6" ry="1.5" fill="#d5cffa" stroke="none"/>
+  <ellipse cx="31" cy="30" rx="2.6" ry="1.5" fill="#d5cffa" stroke="none"/>
+  <ellipse cx="14" cy="24" rx="1.7" ry="1.700" fill="#24354f" stroke="none"><animate attributeName="ry" dur="6s" repeatCount="indefinite" values="1.7;1.7;.2;1.7;1.7;1.7;.2;1.7;1.7" keyTimes="0;.36;.38;.40;.43;.80;.82;.84;1"/></ellipse>
+  <ellipse cx="28" cy="24" rx="1.7" ry="1.700" fill="#24354f" stroke="none"><animate attributeName="ry" dur="6s" repeatCount="indefinite" values="1.7;1.7;.2;1.7;1.7;1.7;.2;1.7;1.7" keyTimes="0;.36;.38;.40;.43;.80;.82;.84;1"/></ellipse>
+  <path d="M17 27 q2 3 4 0 q2 3 4 0" fill="none" stroke-width="1.6"/>
+ </g>
+       </g>
+     </g>
+   </g>
+  </g>
+  <rect x="1" y="1" width="1198" height="278" rx="15" fill="none" stroke="#27364d" stroke-opacity=".85" stroke-width="1.3"/>
+ </g>
+</svg>

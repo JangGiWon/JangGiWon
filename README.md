@@ -1,17 +1,20 @@
-### Hello
+<p align="center">
+  <img src="assets/oriris-banner.gif" alt="ORIRIS — JangGiWon, floating cat-box mascot" width="100%"/>
+</p>
 
-<!--
-**JangGiWon/JangGiWon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build tools for coding agents and Windows networking, with a focus on reliable systems and practical developer workflows.
 
-Here are some ideas to get you started:
+## Selected projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[agent-harness](https://github.com/JangGiWon/agent-harness)**  
+Shared safeguards, verification checks, and cross-review for Claude Code and Codex.
 
+**[token-band](https://github.com/JangGiWon/token-band)**  
+See remaining context, rate-limit usage, and session cost above the Claude Code prompt.
+
+**[Windows 11 Network Optimizer](https://github.com/JangGiWon/Windows11-Network-Optimizer)**  
+Measure speed and latency, tune Windows TCP settings, and restore defaults.
+
+---
+
+Python · C/C++ · TypeScript · Git · Claude Code · Codex
