@@ -15,6 +15,25 @@ See remaining context, rate-limit usage, and session cost above the Claude Code 
 **[Windows 11 Network Optimizer](https://github.com/JangGiWon/Windows11-Network-Optimizer)**  
 Measure speed and latency, tune Windows TCP settings, and restore defaults.
 
----
 
-Python · C/C++ · TypeScript · Git · Claude Code · Codex
+## Technical stack
+
+**Languages & Scripting**
+
+<p>
+  <img src="assets/stack/c.svg" alt="C" height="30"/>
+  <img src="assets/stack/cpp.svg" alt="C++" height="30"/>
+  <img src="assets/stack/java.svg" alt="Java" height="30"/>
+  <img src="assets/stack/python.svg" alt="Python" height="30"/>
+  <img src="assets/stack/shell.svg" alt="Shell" height="30"/>
+</p>
+
+**Platforms & Tooling**
+
+<p>
+  <img src="assets/stack/linux.svg" alt="Linux" height="30"/>
+  <img src="assets/stack/hpux.svg" alt="HP-UX" height="30"/>
+  <img src="assets/stack/gcc.svg" alt="GCC" height="30"/>
+  <img src="assets/stack/git.svg" alt="Git" height="30"/>
+  <img src="assets/stack/podman.svg" alt="Podman" height="30"/>
+</p>
