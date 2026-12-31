@@ -29,13 +29,20 @@ Measure speed and latency, tune Windows TCP settings, and restore defaults.
   <img src="assets/stack/shell.svg" alt="Shell" height="30"/>
 </p>
 
-**Platforms & Tooling**
+**Systems & Tooling**
 
 <p>
   <img src="assets/stack/unix-logo.svg" alt="UNIX" height="30"/>
   <img src="assets/stack/linux.svg" alt="Linux" height="30"/>
+  <img src="assets/stack/git.svg" alt="Git" height="30"/>
+</p>
+
+**Containers & Infrastructure**
+
+<p>
   <img src="assets/stack/docker.svg" alt="Docker" height="30"/>
   <img src="assets/stack/podman.svg" alt="Podman" height="30"/>
   <img src="assets/stack/kubernetes.svg" alt="Kubernetes" height="30"/>
-  <img src="assets/stack/git.svg" alt="Git" height="30"/>
+  <img src="assets/stack/okd.svg" alt="OKD" height="30"/>
+  <img src="assets/stack/openstack.svg" alt="OpenStack" height="30"/>
 </p>
